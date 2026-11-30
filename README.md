@@ -57,3 +57,27 @@ Lai uzvarētu, spēlētājam ir jāsavāc visas monētas, tomēr zaudējums tiek
 ## Spēles ekrāna makets
 
 ![alt text](makets.png)
+
+## Īss tehniskais plāns C++
+
+Objekti tiks sadalīti dažādās klasēs: spēlētājs, ienaidnieks, boost, monēta.
+
+- **Rezultāts** - int
+- **Spēlētāja_pozīcija**
+- **Ienaidnieka_pozīcija**
+- **Tile_map** - kartes_augstums un kartes_platums
+
+Pseidokods
+```c++
+void collision(int player_x, int player_y, int obj_x, int obj_y, sting class,int score){
+    if(player_x == obj_x && player_y == obj_y){
+        if(class == "enemy"){
+            gameover();
+        }
+        else if(class == "coin"){
+            score+=10;
+        }
+    }
+}
+```
+*Kods pārbauda, ​​vai sastaptais objekts ir ienaidnieks vai monēta, un pēc tam vai nu izraisa spēles beigas, vai piešķir punktus.*
