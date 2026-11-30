@@ -18,9 +18,9 @@ Idejas, kas saglabātas no oriģinālās spēles:
 
 *Oriģinālās spēles funkcijas netiks vienkāršotas*
 
-**Mērķis, noteikumi un spēles cikls**
+## Mērķis, noteikumi un spēles cikls
 
-## Spēlētāja mērķis -- savākt visas monētas, kas ir pieejamas labirintā.
+#### Spēlētāja mērķis - savākt visas monētas, kas ir pieejamas labirintā.
 Punktu iegūšana -- katra monēta dod 15 punktus, katrs *boost* dod 5 punktus.
 
 ### Kā var uzvarēt/zaudēt
