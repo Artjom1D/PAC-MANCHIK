@@ -81,3 +81,24 @@ void collision(int player_x, int player_y, int obj_x, int obj_y, sting class,int
 }
 ```
 *Kods pārbauda, ​​vai sastaptais objekts ir ienaidnieks vai monēta, un pēc tam vai nu izraisa spēles beigas, vai piešķir punktus.*
+
+
+## MVP Funckijas
+1. Player pārvietošana
+2. Enemy pārvietošanās
+3. Monētu savākšana
+4. Player nevar iet caur sienam , tostarp aiz spēles laukumam
+5. Kad visas monētas savāktas -> Uzvare
+6. Kad sadursme ar ienaidnieku -> Zaudē
+
+### Secīgi posmi
+| Posms  | Sasniedzamais rezultāts |
+| ------------- | ------------- | 
+| Klašu izveide | Katrai klasei tiek izveidotas pamatfunkcijas (pārvietošanās, reakcija uz sadursmēm, īpašības) |
+| Spēles laukums | Tiek izveidots spēles laukums un tajā esošās sienas |
+| Spraitu izveide | Tiek izveidoti visi spraiti | 
+| Integrācija vienotā spēlē | Tiek izstrādāta spēle |
+
+### Papildu idejas
+- Random laukuma izveide (laukums cik uz cik rūtiņam tas ir un sienu izveidošana).
+- Ļauj spēlēt līdz 2 spēlētājiem.
