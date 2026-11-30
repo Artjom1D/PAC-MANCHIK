@@ -45,3 +45,15 @@ Lai uzvarētu, spēlētājam ir jāsavāc visas monētas, tomēr zaudējums tiek
 | Kustēties uz augšu(uzpiest pogu)  | Poga **W** | Kustēšana uz augšu |
 | Kustēties uz lēju(uzpiest pogu)  | Poga **S** | Kustēšana uz lēju |   
 | Atvert settings(uzpiest pogu)  | Poga **ESC** | Atvēras settings |   
+
+## Spēles objekti un mehānikas
+| Objekts  | Uzdevums | Uzvedība / Mehānikas |
+| ------------- | ------------- | ------------- |
+| Player  | Savākt monētas | Sadursme ar monētu -> savāc monētu / Sadursme ar ienaidnieku -> Player nomirst|
+| Ienaidnieki *parādu piedzinēji* | Noķert Player | Sadursme ar Player -> Player nomirst |
+| Monētas | Nav | Sadursme ar Player -> savāc monētu  |
+
+
+## Spēles ekrāna makets
+
+![alt text](makets.png)
