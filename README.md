@@ -102,3 +102,16 @@ void collision(int player_x, int player_y, int obj_x, int obj_y, sting class,int
 ### Papildu idejas
 - Random laukuma izveide (laukums cik uz cik rūtiņam tas ir un sienu izveidošana).
 - Ļauj spēlēt līdz 2 spēlētājiem.
+
+## Pārbaudes plāns
+| Tests | Situācija | Spēlētaja darbība | Rezultāts |
+| ------------- | ------------- | ------------- | ------------- |
+| **1** | Player movement | Spēlētājais uzspiež A/S/W/D | Player spraitam jākustas attiecīga virziena |
+| **2** | Player mijiedarbība ar Coin | Player saduras ar monēti | Monēta tiek nodzēsta no laukuma un pievienoti punkti pie score |
+| **3** | Spēles beigas *Game over* pārbaude|  Player saduras ar Enemy | Programmai/spēlei jāizvada **Game Over** |
+
+## Avoti
+
+- Skolotāja repozitorijs(https://github.com/TeimursAmirovs2/PD_11/blob/main/11_klase_README_parbaudes_darbs.md)
+- Commit name change(https://docs.github.com/en/pull-requests/how-tos/commit-changes/changing-a-commit-message)
+- Markdown un README(https://www.geeksforgeeks.org/git/what-is-readme-md-file/) 
