@@ -17,3 +17,19 @@ Idejas, kas saglabātas no oriģinālās spēles:
 * Galvenā ideja/mērķis.
 
 *Oriģinālās spēles funkcijas netiks vienkāršotas*
+
+**Mērķis, noteikumi un spēles cikls**
+
+## Spēlētāja mērķis -- savākt visas monētas, kas ir pieejamas labirintā.
+Punktu iegūšana -- katra monēta dod 15 punktus, katrs *boost* dod 5 punktus.
+
+### Kā var uzvarēt/zaudēt
+Lai uzvarētu, spēlētājam ir jāsavāc visas monētas, tomēr zaudējums tiek piešķirts, ja spēlētājs saduras ar ienaidnieku.
+
+*Lai sāktu jaunu mēģinājumu, spēlētājam jānospiež "Mēģināt vēlreiz" (**R**) vai **P**, ja spēle ir beigusies. **Esc + nospiediet "Mēģināt vēlreiz"**, ja spēle turpinās un spēlētājs nav miris.*
+
+### Spēles cikla piemērs
+    
+1. Spēle sākas
+2. Spēlētājs skrien cauri labirintam un vāc monētas
+3. Ja spēlētājs savāc visas monētas -- **UZVARA**. / Ja spēlētājs tiek pieķerts (saduroties ar ienaidnieka trāpījuma lodziņu) -- **ZAUDĒ**
