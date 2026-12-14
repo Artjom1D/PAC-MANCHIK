@@ -15,8 +15,9 @@ void Player::Update(float deltaTime) {
 
 }
 void Player::draw() const {
-    DrawRectangleV(position, Vector2{size, size}, YELLOW);
-    Rectangle source{0.0f, 0.0f,textura.width, textura.height};
+    Rectangle source{0.0f, 0.0f,
+        static_cast<float>(textura.width), 
+        static_cast<float>(textura.height)};
     Rectangle destination{position.x, position.y, size, size};
     DrawTexturePro(textura, source, destination, Vector2{0.0f, 0.0f}, 0.0f, WHITE);
 }
