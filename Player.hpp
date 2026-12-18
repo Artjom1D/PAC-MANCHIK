@@ -7,6 +7,7 @@ class Player {
         float size = 200.0f;
         int score;
         Texture2D textura;
+        Vector2 prev_position;
 
     public:
         Player(float x, float y);
@@ -15,4 +16,7 @@ class Player {
         void setSpeed(float newSpeed);
         void LoadSprite(const char* filePath);
         void UnloadSprite();
+        void CheckScreenEdges();
+        Rectangle GetBounce() const;
+        void CheckCollision(Rectangle other);
 };

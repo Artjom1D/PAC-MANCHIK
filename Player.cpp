@@ -9,7 +9,7 @@ void Player::Update(float deltaTime) {
     if (IsKeyDown(KEY_A) || IsKeyDown(KEY_LEFT))  direction.x -= 1.0f;
     if (IsKeyDown(KEY_S) || IsKeyDown(KEY_DOWN))  direction.y += 1.0f;
     if (IsKeyDown(KEY_W) || IsKeyDown(KEY_UP))    direction.y -= 1.0f;
-
+    prev_position = position;
     position.x += direction.x * speed * deltaTime;
     position.y += direction.y * speed * deltaTime;
 
@@ -32,4 +32,21 @@ void Player::LoadSprite(const char* filePath) {
 
 void Player::UnloadSprite() {
     UnloadTexture(textura);
+}
+void Player:: CheckScreenEdges() {
+    if (position.x < 0) { position.x = 0; }
+    if (position.x > GetScreenWidth() - size) { position.x = GetScreenWidth() - size; }
+    if (position.y < 0) { position.y = 0; }
+    if (position.y > GetScreenHeight() - size) { position.y = GetScreenHeight() - size; }
+}
+
+Rectangle Player::GetBounce() const 
+{
+    return Rectangle{position.x, position.y, size, size};
+}
+
+void Player::CheckCollision(Rectangle other) {
+    if (CheckCollisionRecs(GetBounce(), other)) {
+        position = prev_position;
+    }
 }
